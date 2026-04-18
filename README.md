@@ -1,46 +1,55 @@
 ## 👋 Hey there!
 
-I’m **Anirudra** — a *Computer Science student* passionate about programming, problem solving, and system-level development. 🚀
+I’m **Anirudra** — a Computer Science student who enjoys **building things from scratch and understanding how they work under the hood**. 🚀
 
-I love digging into Operating Systems, mastering Data Structures & Algorithms, and building useful tools and apps — especially in **C/C++**, **Python**, and backend systems.
-
-If curiosity leads me to a challenge, I’ll code, debug, and ship it. 💡
+I’m mainly focused on **Fullstack development, and problem solving**. Whether it’s debugging a tricky issue or implementing a new idea, I enjoy the process as much as the result.
 
 ---
 
-### 🛠️ Tech & Tools  
-- **Languages:** C, C++, Python  
-- **Web / Backend:** MongoDB, MySQL  
-- **Core CS:** OS Concepts, DSA, DBMS, CN
-- **Tools:** Git, VS Code
+### 🛠️ Tech & Tools
+
+* **Languages:** C, C++, Python, JavaScript
+* **Frontend:** React, HTML, CSS, Tailwind CSS
+* **Backend:** Node.js, Express.js
+* **Database:** MongoDB, MySQL
+* **Core CS:** Operating Systems, DSA, DBMS, Computer Networks
+* **Tools & Others:** Git, GitHub, VS Code, Postman, REST APIs
 
 ---
 
-### 📌 Projects  
-Some of the things I’ve worked on:
+### 📌 Projects
 
-- 💬 **Chat App**  
-  Real-time chat application with user authentication and messaging features  
-  *(focused on backend logic and data handling)*
+Here are some things I’ve built:
 
-- 🏨 **Hostel Management System**  
-  Flask + MySQL based system for managing rooms, students, and payments  
+* 💬 **Chat App**
+  Real-time chat application using Socket.IO with authentication and image upload
+  *(focused on backend logic, real-time communication, and scalability)*
 
-- ⚙️ **Operating System Programs**  
-  Process creation, signals, IPC, multithreading, and synchronization  
+* 🤖 **ExamNotesAI**
+  AI-powered app that generates structured notes with PDF export and visualizations
+  *(worked on AI integration, backend APIs, and full-stack flow)*
 
-- 📊 **DSA Implementations**  
-  Clean and optimized solutions in C/C++
-
----
-
-### ⚡ Fun Facts  
-- I’m always curious about how things work under the hood ⚙️  
-- Debugging feels like solving a puzzle 🧩  
-- Coffee ☕ optional — logic and loops mandatory 😉
-- love eating 🍔🍕
+* 💰 **Expense Tracker**
+  Full-stack app with authentication, analytics, and Excel import support
+  *(focused on data handling, charts, and backend features)*
 
 ---
 
-Thanks for stopping by — let’s build stuff that matters! ✨
+### ⚡ Fun Facts
 
+* I like understanding *why* something works, not just *how*
+* Debugging feels like solving a puzzle 🧩
+* Most bugs disappear after `console.log()` 😄
+* 🍔 + 💻 = productivity
+
+---
+
+### 🚀 Current Focus
+
+* Improving problem-solving (DSA)
+* Building real-world full-stack projects
+* Strengthening backend & system design
+
+---
+
+Thanks for stopping by — always open to learning and building something interesting! ✨
